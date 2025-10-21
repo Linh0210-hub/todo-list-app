@@ -41,3 +41,10 @@ if __name__ == "__main__":
     # Liệt kê lại để thấy trạng thái
     list_tasks()
 
+def delete_task(task_index):
+    """Xóa công việc theo index khỏi danh sách."""
+    if 0 <= task_index < len(tasks):
+        removed_task = tasks.pop(task_index)
+        print(f"Công việc '{removed_task['name']}' đã bị xóa.")
+    else:
+        print("Chỉ số công việc không hợp lệ.")
